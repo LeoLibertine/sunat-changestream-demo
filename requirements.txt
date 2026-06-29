@@ -1,0 +1,22 @@
+# MongoDB
+pymongo[srv]>=4.7.0
+
+# Kafka (Confluent - wrapper oficial de librdkafka)
+confluent-kafka>=2.4.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# Data models
+pydantic>=2.7.0
+
+# Web server (dashboard)
+fastapi>=0.111.0
+uvicorn>=0.30.0
+sse-starlette>=2.0.0
+
+# Terminal UI (demos)
+rich>=13.7.0
+
+# HTTP client (health checks, Atlas API)
+httpx>=0.27.0
